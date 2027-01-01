@@ -67,6 +67,17 @@ Ask: "Show me the free example from Keyword Checker." You should get a sample re
 
 **Real figures come from [Keyword Checker](https://apify.com/tidyinsight/keyword-search-volume), a paid tool that we sell on Apify, and need a paid Apify plan.** On Apify's free plan you get the example report. This plug-in tells your assistant to state the price and wait for your yes before every paid run.
 
+## Ready-made searches
+
+Each link opens Keyword Checker with the settings filled in. Replace the example with your own keywords or website. Real figures need a paid Apify plan.
+
+- **Plan your pages:** [keyword clustering tool](https://apify.com/tidyinsight/keyword-search-volume/examples/keyword-clustering-tool) and [low-competition keywords](https://apify.com/tidyinsight/keyword-search-volume/examples/low-competition-keyword-finder)
+- **Serve one area:** [local keyword research](https://apify.com/tidyinsight/keyword-search-volume/examples/local-keyword-research)
+- **Get ideas from a rival's website:** [competitor keyword research](https://apify.com/tidyinsight/keyword-search-volume/examples/competitor-keyword-research)
+- **Sell online:** [keyword research for ecommerce](https://apify.com/tidyinsight/keyword-search-volume/examples/keyword-research-for-ecommerce) and [for affiliate marketing](https://apify.com/tidyinsight/keyword-search-volume/examples/keyword-research-for-affiliate-marketing)
+- **Run Google Ads:** [PPC keyword research](https://apify.com/tidyinsight/keyword-search-volume/examples/ppc-keyword-research) and [CPC checker](https://apify.com/tidyinsight/keyword-search-volume/examples/cpc-checker)
+- **Connect an app or an AI assistant:** [keyword search volume API](https://apify.com/tidyinsight/keyword-search-volume/examples/keyword-search-volume-api) and [SEO MCP tool](https://apify.com/tidyinsight/keyword-search-volume/examples/seo-mcp-keyword-research)
+
 ## Your money
 
 - The price depends only on how many keywords you check or ask for. AI search volume adds US$0.27, if you want it.

@@ -1,6 +1,12 @@
+<p align="center">
+  <img src="assets/banner.png" alt="SEO tools for your AI assistant: ask which Google keywords to go after first, and get a plan" width="860">
+</p>
+
 # SEO Tools by TidyInsight
 
 Find out which Google keywords to go after first, inside the AI assistant you already use.
+
+**[Install it](#install-it)** in one or two lines, or **[see what's free](#whats-free-and-what-isnt)** first.
 
 Ask in your own words:
 
@@ -10,17 +16,19 @@ Ask in your own words:
 
 You get a short plan: what to target now, what to write, what to skip and why.
 
-## What's free and what isn't
+## What an answer looks like
 
-| Your assistant can                                                                               | Cost                        |
-| ------------------------------------------------------------------------------------------------ | --------------------------- |
-| Tidy your list, group it into pages and suggest what to write, without search figures            | Free, with no account       |
-| Show you the example report, with made-up figures                                                | Free, with an Apify account |
-| Get real search volume, cost per click, SEO difficulty, trends and advice for up to 100 keywords | US$0.30                     |
-| Do the same for 1,000 keywords                                                                   | US$1.65                     |
-| Do the same for 10,000 keywords                                                                  | US$8.40                     |
+> **You:** Which of these keywords should I go after first?
+>
+> **Your assistant:** Start with these three. Two of them also look easy to rank for.
+>
+> | Keyword               | Score | What to do | Searches a month | SEO difficulty |
+> | --------------------- | ----- | ---------- | ---------------- | -------------- |
+> | emergency roof repair | 79    | Target now | 3,600            | 27 (easy)      |
+> | metal roof cost       | 75    | Target now | 14,800           | 41 (medium)    |
+> | ice dam removal cost  | 74    | Target now | 320              | 11 (easy)      |
 
-**Real figures come from [Keyword Checker](https://apify.com/tidyinsight/keyword-search-volume), a paid tool that we sell on Apify, and need a paid Apify plan.** On Apify's free plan you get the example report. This plug-in tells your assistant to state the price and wait for your yes before every paid run.
+_These figures are made up. They come from the free example, about a fictional roofing company._
 
 ## Install it
 
@@ -46,6 +54,18 @@ https://mcp.apify.com?tools=tidyinsight/keyword-search-volume
 ## Check that it works
 
 Ask: "Show me the free example from Keyword Checker." You should get a sample report about a roofing company, with a note that its figures are made up. It costs nothing.
+
+## What's free and what isn't
+
+| Your assistant can                                                                               | Cost                        |
+| ------------------------------------------------------------------------------------------------ | --------------------------- |
+| Tidy your list, group it into pages and suggest what to write, without search figures            | Free, with no account       |
+| Show you the example report, with made-up figures                                                | Free, with an Apify account |
+| Get real search volume, cost per click, SEO difficulty, trends and advice for up to 100 keywords | US$0.30                     |
+| Do the same for 1,000 keywords                                                                   | US$1.65                     |
+| Do the same for 10,000 keywords                                                                  | US$8.40                     |
+
+**Real figures come from [Keyword Checker](https://apify.com/tidyinsight/keyword-search-volume), a paid tool that we sell on Apify, and need a paid Apify plan.** On Apify's free plan you get the example report. This plug-in tells your assistant to state the price and wait for your yes before every paid run.
 
 ## Your money
 

@@ -1,0 +1,40 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "tidyinsight-seo-tools",
+  "version": "1.0.0",
+  "description": "Find out which Google keywords to go after first. Sorts your list for free, then gets real search volume, CPC and SEO difficulty from Keyword Checker, a paid tool on Apify, once you approve the price.",
+  "author": {
+    "name": "TidyInsight",
+    "url": "https://apify.com/tidyinsight"
+  },
+  "homepage": "https://apify.com/tidyinsight/keyword-search-volume",
+  "license": "MIT",
+  "keywords": [
+    "keyword-research",
+    "search-volume",
+    "keyword-difficulty",
+    "cpc",
+    "seo",
+    "google-ads",
+    "content-planning"
+  ],
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "SEO Tools by TidyInsight",
+        "shortDescription": "Pick the right keywords first",
+        "longDescription": "Find out which Google keywords to go after first. Sorts your list for free, then gets real search volume, CPC and SEO difficulty from Keyword Checker, a paid tool on Apify, once you approve the price.",
+        "developerName": "TidyInsight",
+        "category": "Marketing",
+        "websiteURL": "https://apify.com/tidyinsight/keyword-search-volume",
+        "privacyPolicyURL": "https://apify.com/tidyinsight/keyword-search-volume#your-privacy",
+        "logo": "./assets/icon.png",
+        "composerIcon": "./assets/icon.png",
+        "defaultPrompt": [
+          "Which of these keywords should I go after first?",
+          "Find 100 keyword ideas for my business"
+        ]
+      }
+    }
+  }
+}

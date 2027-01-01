@@ -1,0 +1,16 @@
+{
+  "name": "tidyinsight",
+  "owner": {
+    "name": "TidyInsight"
+  },
+  "metadata": {
+    "description": "Plug-ins by TidyInsight"
+  },
+  "plugins": [
+    {
+      "name": "tidyinsight-seo-tools",
+      "source": "./",
+      "description": "Find out which Google keywords to go after first. Sorts your list for free, then gets real search volume, CPC and SEO difficulty from Keyword Checker, a paid tool on Apify, once you approve the price."
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "name": "tidyinsight-seo-tools",
+  "version": "1.0.0",
+  "description": "Find out which Google keywords to go after first. Sorts your list for free, then gets real search volume, CPC and SEO difficulty from Keyword Checker, a paid tool on Apify, once you approve the price.",
+  "mcpServers": {
+    "tidyinsight": {
+      "type": "http",
+      "url": "https://mcp.apify.com?tools=tidyinsight/keyword-search-volume"
+    }
+  }
+}

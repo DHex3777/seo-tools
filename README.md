@@ -61,15 +61,15 @@ Ask: "Show me the free example from Keyword Checker." You should get a sample re
 | ------------------------------------------------------------------------------------------------ | --------------------------- |
 | Tidy your list, group it into pages and suggest what to write, without search figures            | Free, with no account       |
 | Show you the example report, with made-up figures                                                | Free, with an Apify account |
-| Get real search volume, cost per click, SEO difficulty, trends and advice for up to 100 keywords | US$0.30                     |
-| Do the same for 1,000 keywords                                                                   | US$1.65                     |
-| Do the same for 10,000 keywords                                                                  | US$8.40                     |
+| Get real search volume, cost per click, SEO difficulty, trends and advice for up to 100 keywords | US$0.27                     |
+| Do the same for 1,000 keywords                                                                   | US$1.49                     |
+| Do the same for 10,000 keywords                                                                  | US$7.56                     |
 
 **Real figures come from [Keyword Checker](https://apify.com/tidyinsight/keyword-search-volume), a paid tool that we sell on Apify, and need a paid Apify plan.** On Apify's free plan you get the example report. This plug-in tells your assistant to state the price and wait for your yes before every paid run.
 
 ## Your money
 
-- The price depends only on how many keywords you check or ask for. AI search volume adds US$0.30, if you want it.
+- The price depends only on how many keywords you check or ask for. AI search volume adds US$0.27, if you want it.
 - Every run is charged, even with the same keywords, so your assistant is told to run each list once.
 - Assistants can make mistakes. If your app asks before it uses a tool, keep that switched on.
 - You can cap your monthly Apify spending. In Apify Console, open **Billing**, then the **Limits** tab.

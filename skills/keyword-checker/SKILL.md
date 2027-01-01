@@ -5,7 +5,7 @@ license: MIT
 compatibility: Sorting a list needs nothing. Real figures need the Apify connection that comes with this plug-in and a paid Apify plan.
 metadata:
   author: TidyInsight
-  version: '1.0.0'
+  version: '1.0.1'
 ---
 
 # Keyword Checker
@@ -50,18 +50,18 @@ Prices are in US dollars and go on the user's Apify bill.
 
 | Keywords in one run | Price |
 | ------------------- | ----- |
-| 1 to 100            | $0.30 |
-| 500                 | $0.90 |
-| 1,000               | $1.65 |
-| 5,000               | $4.65 |
-| 10,000 (the most)   | $8.40 |
+| 1 to 100            | $0.27 |
+| 500                 | $0.81 |
+| 1,000               | $1.49 |
+| 5,000               | $4.19 |
+| 10,000 (the most)   | $7.56 |
 
-- From 101 to 1,000, each extra keyword adds $0.0015. After that, every two extra keywords add $0.0015.
+- From 101 to 1,000, each extra keyword adds $0.00135. After that, every two extra keywords add $0.00135.
 - For ideas and websites, the price depends on how many keywords you ask for (`maxResults`).
-- AI search volume adds $0.30. Offer it only if the user asks how often people put a question to AI assistants.
+- AI search volume adds $0.27. Offer it only if the user asks how often people put a question to AI assistants.
 - Real figures need a paid Apify plan. On Apify's free plan, the tool returns a made-up example and charges no report fees.
 
-Ask in this style: "Checking these 42 keywords for Australia costs US$0.30 on your Apify account, and you need a paid Apify plan. Shall I run it?" If the user thinks in another currency, add a rough amount in it.
+Ask in this style: "Checking these 42 keywords for Australia costs US$0.27 on your Apify account, and you need a paid Apify plan. Shall I run it?" If the user thinks in another currency, add a rough amount in it.
 
 If they'd rather look first, offer the free example (`"demoMode": true`).
 
@@ -141,7 +141,7 @@ Then offer one next step, such as an outline for the first page. Don't suggest a
 | ----------------------------------------------- | ------------------------------------------------------------------------------------------------ |
 | "No report fees were charged"                   | Read the message, fix that setting and try again. The yes still counts.                          |
 | A place wasn't found, or several share the name | Offer the places in the message and let the user choose.                                         |
-| The run failed without that sentence            | It may have cost the $0.05 start fee. Tell the user, and ask before trying again.                |
+| The run failed without that sentence            | It may have cost the $0.045 start fee. Tell the user, and ask before trying again.                |
 | Many keywords have no data                      | Normal for rare searches. List a few, and don't call them worthless.                             |
 | Sign-in or permission error                     | Ask the user to reconnect Apify in their app. Never ask for a password or API token in the chat. |
 | No Apify connection at all                      | Do step 2, then show the steps in [references/connect.md](references/connect.md).                |

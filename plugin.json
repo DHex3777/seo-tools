@@ -1,7 +1,7 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "tidyinsight-seo-tools",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Find out which Google keywords to go after first. Sorts your list for free, then gets real search volume, CPC and SEO difficulty from Keyword Checker, a paid tool on Apify, once you approve the price.",
   "author": {
     "name": "TidyInsight",
